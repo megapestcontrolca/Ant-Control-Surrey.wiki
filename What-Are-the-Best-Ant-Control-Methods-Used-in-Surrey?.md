@@ -5,7 +5,7 @@
 <p style="text-align: justify;"></p>
 <p style="text-align: justify;">A solid understanding of their nesting habits and food sources is the foundation of any successful <strong><a href="https://megapestcontrol.com/surrey/">Surrey Pest Control</a></strong> strategy. Knowing where ants live and what attracts them can help determine the most effective way to get rid of them.</p>
 <p style="text-align: justify;"></p>
-<p><a href="https://jpcdn.it/img/49c9371854894342148ff27700a4dea7.jpg"><img src="https://jpcdn.it/img/small/49c9371854894342148ff27700a4dea7.jpg" border="0" alt="ants.jpg" width="500" height="333" style="display: block; margin-left: auto; margin-right: auto;"></a></p>
+<p><a href="https://jpcdn.it/img/49c9371854894342148ff27700a4dea7.jpg"><img src="https://megapestcontrol.com/wp-content/uploads/2023/05/Ants.jpg" border="0" alt="ants.jpg" width="550" height="243" style="display: block; margin-left: auto; margin-right: auto;"></a></p>
 <p style="text-align: justify;"></p>
 <h2>Top Ant Control Methods Used in Surrey</h2>
 <h3>1. Baiting Systems</h3>
@@ -22,6 +22,8 @@
 <h3>4. Sanitation and Food Storage</h3>
 <p style="text-align: justify;">Ants are drawn to food, particularly sugary and greasy substances. To discourage infestations, homeowners and businesses must practice good sanitation. Wiping down surfaces, storing food in airtight containers, and taking out the trash regularly are simple but powerful deterrents. Effective sanitation supports professional pest control efforts and makes your property less attractive to ants.</p>
 <p style="text-align: justify;"></p>
+<p><img src="https://megapestcontrol.com/wp-content/uploads/2023/04/coronavirus-pandemic-disinfectant-protective-suit-mask-sprays-disinfectants-room-scaled.jpg" border="0" alt="" width="500" height="333" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p></p>
 <h3>5. Natural Remedies</h3>
 <p style="text-align: justify;">For those looking for eco-friendly alternatives, natural methods such as diatomaceous earth, vinegar sprays, and essential oils like peppermint and tea tree oil can offer temporary relief. While these solutions might not eradicate an entire colony, they are helpful in repelling ants and maintaining a pest-free zone when used consistently.</p>
 <p style="text-align: justify;"></p>
